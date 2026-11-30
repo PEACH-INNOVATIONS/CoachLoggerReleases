@@ -1,4 +1,4 @@
-version=38
-url=https://raw.githubusercontent.com/PEACH-INNOVATIONS/CoachLoggerReleases/main/sensorbox/sensorbox_v38.bin
-size=333264
-crc32=0x4d376aa7
+version=39
+url=https://raw.githubusercontent.com/PEACH-INNOVATIONS/CoachLoggerReleases/main/sensorbox/sensorbox_v39.bin
+size=337944
+crc32=0xdbdbd6ff
