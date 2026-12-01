@@ -1,4 +1,4 @@
-version=49
-url=https://raw.githubusercontent.com/PEACH-INNOVATIONS/CoachLoggerReleases/main/logger/logger_v49.bin
-size=991444
-crc32=0xea86e283
+version=48
+url=https://raw.githubusercontent.com/PEACH-INNOVATIONS/CoachLoggerReleases/main/logger/logger_v48.bin
+size=984508
+crc32=0xf356f7d3
