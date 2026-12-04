@@ -1,4 +1,4 @@
-version=95
-url=https://raw.githubusercontent.com/PEACH-INNOVATIONS/CoachLoggerReleases/main/radiologger/radiologger_v95.bin
-size=1117300
-crc32=0x630f1c4e
+version=96
+url=https://raw.githubusercontent.com/PEACH-INNOVATIONS/CoachLoggerReleases/main/radiologger/radiologger_v96.bin
+size=1118684
+crc32=0x06d85ce7
