@@ -1,4 +1,4 @@
-version=83
-url=https://raw.githubusercontent.com/PEACH-INNOVATIONS/CoachLoggerReleases/main/coach/coach_v83.bin
-size=985316
-crc32=0x66a6a78a
+version=84
+url=https://raw.githubusercontent.com/PEACH-INNOVATIONS/CoachLoggerReleases/main/coach/coach_v84.bin
+size=985292
+crc32=0x1f269f11
