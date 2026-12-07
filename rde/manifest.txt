@@ -1,4 +1,4 @@
-version=49
-url=https://raw.githubusercontent.com/PEACH-INNOVATIONS/CoachLoggerReleases/main/rde/rde_v49.bin
-size=252896
-crc32=0xc337e27e
+version=50
+url=https://raw.githubusercontent.com/PEACH-INNOVATIONS/CoachLoggerReleases/main/rde/rde_v50.bin
+size=253024
+crc32=0x7ed88de4
