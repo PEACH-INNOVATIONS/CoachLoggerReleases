@@ -1,4 +1,4 @@
-version=33
-url=https://raw.githubusercontent.com/PEACH-INNOVATIONS/CoachLoggerReleases/main/rower/rower_v33.bin
-size=803960
-crc32=0xaf93d012
+version=34
+url=https://raw.githubusercontent.com/PEACH-INNOVATIONS/CoachLoggerReleases/main/rower/rower_v34.bin
+size=804792
+crc32=0xb2c22778
